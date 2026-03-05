@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu</title>
+    <link rel="stylesheet" href="Estilo.css">
+    <link rel="icon" type="image/x-icon" href="imagen/DG.jpeg">
+</head>
+<body>
+    <header>
+        <h1>Delicias Gourmet</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="#Platillas">Platillos</a>
+            <a href="#Bebidas">Bebidas</a>
+            <a href="#Postres">Postres</a>
+        </nav>
+    </header>
+    <section id="Platillos">
+        <h2>PLATILLOS</h2>
+        <div class="menu-items">
+
+    <div class="item">
+    <img src="imagen/pollo.jpeg" alt="Pollo al horno con papas" width="150" height="120">
+    <h3>Pollo al horno con papas</h3>
+    <p>Muslos de pollo de corral asados con papines de la Vega</p>
+    <span>$850 MXN</span>
+
+    <div class="contador1">
+    <button onclick="disminuir1()">−</button>
+    <span id="cantidad1">0</span>
+    <button onclick="incrementar1()">+</button>
+    </div>
+    <script>
+        let cantidad1 = 0;
+
+        function incrementar1() {
+            cantidad1++;
+            document.getElementById("cantidad1").textContent = cantidad1;
+        }
+
+        function disminuir1() {
+            if (cantidad1 > 0) {
+                cantidad1--;
+                document.getElementById("cantidad1").textContent = cantidad1;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+
+<div class="item">
+<img src="imagen/filete.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Filete Mignon</h3>
+<p>Carne premium con salsa de vino tinto</p>
+<span>$450 MXN</span>
+<div class="contador2">
+    <button onclick="disminuir2()">−</button>
+    <span id="cantidad2">0</span>
+    <button onclick="incrementar2()">+</button>
+    </div>
+    <script>
+        let cantidad2 = 0;
+
+        function incrementar2() {
+            cantidad2++;
+            document.getElementById("cantidad2").textContent = cantidad2;
+        }
+
+        function disminuir2() {
+            if (cantidad2 > 0) {
+                cantidad2--;
+                document.getElementById("cantidad2").textContent = cantidad2;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/curry.jpg" alt="curry indio" width="150" height="120">
+<h3>Curry Indio</h3>
+<p> ingredientes clave incluyen carne,verduras y una mezcla de especias</p>
+<span>$450 MXN</span>
+<div class="contador3">
+    <button onclick="disminuir3()">−</button>
+    <span id="cantidad3">0</span>
+    <button onclick="incrementar3()">+</button>
+    </div>
+    <script>
+        let cantidad3 = 0;
+
+        function incrementar3() {
+            cantidad3++;
+            document.getElementById("cantidad3").textContent = cantidad3;
+        }
+
+        function disminuir3() {
+            if (cantidad3 > 0) {
+                cantidad3--;
+                document.getElementById("cantidad3").textContent = cantidad3;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+            
+
+<div class="item">
+    <img src="imagen/paella.jpg" alt="paella Española" width="150" height="120">
+<h3>Paella Española</h3>
+<p>arroz cocido con azafrán y una variedad de ingredientes, 
+    como pollo, conejo, mariscos o verduras.</p>
+<span>$450 MXN</span>
+<div class="contador4">
+    <button onclick="disminuir4()">−</button>
+    <span id="cantidad4">0</span>
+    <button onclick="incrementar4()">+</button>
+    </div>
+    <script>
+        let cantidad4 = 0;
+
+        function incrementar4() {
+            cantidad4++;
+            document.getElementById("cantidad4").textContent = cantidad4;
+        }
+
+        function disminuir4() {
+            if (cantidad4 > 0) {
+                cantidad4--;
+                document.getElementById("cantidad4").textContent = cantidad4;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+    <script>
+        let precio =450;
+        function total()
+        {
+        cantidad4*precio;
+        document.getElementById("precio").textContent =precio;
+        }
+    </script>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/bagute.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Baguette Francés</h3>
+<p>Pan crujiente y alargado es famoso por su corteza dorada y su miga suave</p>
+<span>$450 MXN</span>
+<div class="contador5">
+    <button onclick="disminuir5()">−</button>
+    <span id="cantidad5">0</span>
+    <button onclick="incrementar5()">+</button>
+    </div>
+    <script>
+        let cantidad5 = 0;
+
+        function incrementar5() {
+            cantidad5++;
+            document.getElementById("cantidad5").textContent = cantidad5;
+        }
+
+        function disminuir5() {
+            if (cantidad5 > 0) {
+                cantidad5--;
+                document.getElementById("cantidad5").textContent = cantidad5;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+</div>
+    </section>
+    <section>
+        
+        <div class="menu-items">
+
+    <div class="item">
+    <img src="imagen/pollo.jpeg" alt="Pollo al horno con papas" width="150" height="120">
+    <h3>Pollo al horno con papas</h3>
+    <p>Muslos de pollo de corral asados con papines de la Vega</p>
+    <span>$850 MXN</span>
+
+    <div class="contador1">
+    <button onclick="disminuir1()">−</button>
+    <span id="cantidad1">0</span>
+    <button onclick="incrementar1()">+</button>
+    </div>
+    <script>
+        let cantidad1 = 0;
+
+        function incrementar1() {
+            cantidad1++;
+            document.getElementById("cantidad1").textContent = cantidad1;
+        }
+
+        function disminuir1() {
+            if (cantidad1 > 0) {
+                cantidad1--;
+                document.getElementById("cantidad1").textContent = cantidad1;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+
+<div class="item">
+<img src="imagen/filete.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Filete Mignon</h3>
+<p>Carne premium con salsa de vino tinto</p>
+<span>$450 MXN</span>
+<div class="contador2">
+    <button onclick="disminuir2()">−</button>
+    <span id="cantidad2">0</span>
+    <button onclick="incrementar2()">+</button>
+    </div>
+    <script>
+        let cantidad2 = 0;
+
+        function incrementar2() {
+            cantidad2++;
+            document.getElementById("cantidad2").textContent = cantidad2;
+        }
+
+        function disminuir2() {
+            if (cantidad2 > 0) {
+                cantidad2--;
+                document.getElementById("cantidad2").textContent = cantidad2;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/curry.jpg" alt="curry indio" width="150" height="120">
+<h3>Curry Indio</h3>
+<p> ingredientes clave incluyen carne,verduras y una mezcla de especias</p>
+<span>$450 MXN</span>
+<div class="contador3">
+    <button onclick="disminuir3()">−</button>
+    <span id="cantidad3">0</span>
+    <button onclick="incrementar3()">+</button>
+    </div>
+    <script>
+        let cantidad3 = 0;
+
+        function incrementar3() {
+            cantidad3++;
+            document.getElementById("cantidad3").textContent = cantidad3;
+        }
+
+        function disminuir3() {
+            if (cantidad3 > 0) {
+                cantidad3--;
+                document.getElementById("cantidad3").textContent = cantidad3;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+            
+
+<div class="item">
+    <img src="imagen/paella.jpg" alt="paella Española" width="150" height="120">
+<h3>Paella Española</h3>
+<p>arroz cocido con azafrán y una variedad de ingredientes, 
+    como pollo, conejo, mariscos o verduras.</p>
+<span>$450 MXN</span>
+<div class="contador4">
+    <button onclick="disminuir4()">−</button>
+    <span id="cantidad4">0</span>
+    <button onclick="incrementar4()">+</button>
+    </div>
+    <script>
+        let cantidad4 = 0;
+
+        function incrementar4() {
+            cantidad4++;
+            document.getElementById("cantidad4").textContent = cantidad4;
+        }
+
+        function disminuir4() {
+            if (cantidad4 > 0) {
+                cantidad4--;
+                document.getElementById("cantidad4").textContent = cantidad4;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+    <script>
+        let precio =450;
+        function total()
+        {
+        cantidad4*precio;
+        document.getElementById("precio").textContent =precio;
+        }
+    </script>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/bagute.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Baguette Francés</h3>
+<p>Pan crujiente y alargado es famoso por su corteza dorada y su miga suave</p>
+<span>$450 MXN</span>
+<div class="contador5">
+    <button onclick="disminuir5()">−</button>
+    <span id="cantidad5">0</span>
+    <button onclick="incrementar5()">+</button>
+    </div>
+    <script>
+        let cantidad5 = 0;
+
+        function incrementar5() {
+            cantidad5++;
+            document.getElementById("cantidad5").textContent = cantidad5;
+        }
+
+        function disminuir5() {
+            if (cantidad5 > 0) {
+                cantidad5--;
+                document.getElementById("cantidad5").textContent = cantidad5;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+</div>
+
+    </section >
+    <section>
+        <div class="menu-items">
+
+    <div class="item">
+    <img src="imagen/pollo.jpeg" alt="Pollo al horno con papas" width="150" height="120">
+    <h3>Pollo al horno con papas</h3>
+    <p>Muslos de pollo de corral asados con papines de la Vega</p>
+    <span>$850 MXN</span>
+
+    <div class="contador1">
+    <button onclick="disminuir1()">−</button>
+    <span id="cantidad1">0</span>
+    <button onclick="incrementar1()">+</button>
+    </div>
+    <script>
+        let cantidad1 = 0;
+
+        function incrementar1() {
+            cantidad1++;
+            document.getElementById("cantidad1").textContent = cantidad1;
+        }
+
+        function disminuir1() {
+            if (cantidad1 > 0) {
+                cantidad1--;
+                document.getElementById("cantidad1").textContent = cantidad1;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+
+<div class="item">
+<img src="imagen/filete.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Filete Mignon</h3>
+<p>Carne premium con salsa de vino tinto</p>
+<span>$450 MXN</span>
+<div class="contador2">
+    <button onclick="disminuir2()">−</button>
+    <span id="cantidad2">0</span>
+    <button onclick="incrementar2()">+</button>
+    </div>
+    <script>
+        let cantidad2 = 0;
+
+        function incrementar2() {
+            cantidad2++;
+            document.getElementById("cantidad2").textContent = cantidad2;
+        }
+
+        function disminuir2() {
+            if (cantidad2 > 0) {
+                cantidad2--;
+                document.getElementById("cantidad2").textContent = cantidad2;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/curry.jpg" alt="curry indio" width="150" height="120">
+<h3>Curry Indio</h3>
+<p> ingredientes clave incluyen carne,verduras y una mezcla de especias</p>
+<span>$450 MXN</span>
+<div class="contador3">
+    <button onclick="disminuir3()">−</button>
+    <span id="cantidad3">0</span>
+    <button onclick="incrementar3()">+</button>
+    </div>
+    <script>
+        let cantidad3 = 0;
+
+        function incrementar3() {
+            cantidad3++;
+            document.getElementById("cantidad3").textContent = cantidad3;
+        }
+
+        function disminuir3() {
+            if (cantidad3 > 0) {
+                cantidad3--;
+                document.getElementById("cantidad3").textContent = cantidad3;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+            
+
+<div class="item">
+    <img src="imagen/paella.jpg" alt="paella Española" width="150" height="120">
+<h3>Paella Española</h3>
+<p>arroz cocido con azafrán y una variedad de ingredientes, 
+    como pollo, conejo, mariscos o verduras.</p>
+<span>$450 MXN</span>
+<div class="contador4">
+    <button onclick="disminuir4()">−</button>
+    <span id="cantidad4">0</span>
+    <button onclick="incrementar4()">+</button>
+    </div>
+    <script>
+        let cantidad4 = 0;
+
+        function incrementar4() {
+            cantidad4++;
+            document.getElementById("cantidad4").textContent = cantidad4;
+        }
+
+        function disminuir4() {
+            if (cantidad4 > 0) {
+                cantidad4--;
+                document.getElementById("cantidad4").textContent = cantidad4;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+    <script>
+        let precio =450;
+        function total()
+        {
+        cantidad4*precio;
+        document.getElementById("precio").textContent =precio;
+        }
+    </script>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/bagute.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Baguette Francés</h3>
+<p>Pan crujiente y alargado es famoso por su corteza dorada y su miga suave</p>
+<span>$450 MXN</span>
+<div class="contador5">
+    <button onclick="disminuir5()">−</button>
+    <span id="cantidad5">0</span>
+    <button onclick="incrementar5()">+</button>
+    </div>
+    <script>
+        let cantidad5 = 0;
+
+        function incrementar5() {
+            cantidad5++;
+            document.getElementById("cantidad5").textContent = cantidad5;
+        }
+
+        function disminuir5() {
+            if (cantidad5 > 0) {
+                cantidad5--;
+                document.getElementById("cantidad5").textContent = cantidad5;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+</div>
+    </section>
+    <section id="Bebidas">
+        <h2>BEBIDAS</h2>
+        <div class="menu-items">
+
+    <div class="item">
+    <img src="imagen/daiquiri.jpg" width="150" height="120">
+    <h3>Daiquirí</h3>
+    <p>preparación típica es a base de ron blanco, hielo y zumo de limón</p>
+    <span>$150 MXN</span>
+
+    <div class="contador1">
+    <button onclick="disminuir1()">−</button>
+    <span id="cantidad1">0</span>
+    <button onclick="incrementar1()">+</button>
+    </div>
+    <script>
+        let cantidad1 = 0;
+
+        function incrementar1() {
+            cantidad1++;
+            document.getElementById("cantidad1").textContent = cantidad1;
+        }
+
+        function disminuir1() {
+            if (cantidad1 > 0) {
+                cantidad1--;
+                document.getElementById("cantidad1").textContent = cantidad1;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+
+<div class="item">
+<img src="imagen/margarita.jpg" width="150" height="120">
+<h3>Margarita</h3>
+<p> mezcla de limón, naranja, hielos y tequila</p>
+<span>$450 MXN</span>
+<div class="contador2">
+    <button onclick="disminuir2()">−</button>
+    <span id="cantidad2">0</span>
+    <button onclick="incrementar2()">+</button>
+    </div>
+    <script>
+        let cantidad2 = 0;
+
+        function incrementar2() {
+            cantidad2++;
+            document.getElementById("cantidad2").textContent = cantidad2;
+        }
+
+        function disminuir2() {
+            if (cantidad2 > 0) {
+                cantidad2--;
+                document.getElementById("cantidad2").textContent = cantidad2;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/curry.jpg" alt="curry indio" width="150" height="120">
+<h3>Martini</h3>
+<p> Compuesta de ginebra con vermú seco. 
+    lleva una aceituna o un twist de limón</p>
+<span>$450 MXN</span>
+<div class="contador3">
+    <button onclick="disminuir3()">−</button>
+    <span id="cantidad3">0</span>
+    <button onclick="incrementar3()">+</button>
+    </div>
+    <script>
+        let cantidad3 = 0;
+
+        function incrementar3() {
+            cantidad3++;
+            document.getElementById("cantidad3").textContent = cantidad3;
+        }
+
+        function disminuir3() {
+            if (cantidad3 > 0) {
+                cantidad3--;
+                document.getElementById("cantidad3").textContent = cantidad3;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+            
+
+<div class="item">
+    <img src="imagen/paella.jpg" alt="paella Española" width="150" height="120">
+<h3>Mojito</h3>
+<p>compuesto por ron, algunas cucharadas de azúcar,
+     limón, hierbabuena y en algunos casos agua mineralizada</p>
+<span>$450 MXN</span>
+<div class="contador4">
+    <button onclick="disminuir4()">−</button>
+    <span id="cantidad4">0</span>
+    <button onclick="incrementar4()">+</button>
+    </div>
+    <script>
+        let cantidad4 = 0;
+
+        function incrementar4() {
+            cantidad4++;
+            document.getElementById("cantidad4").textContent = cantidad4;
+        }
+
+        function disminuir4() {
+            if (cantidad4 > 0) {
+                cantidad4--;
+                document.getElementById("cantidad4").textContent = cantidad4;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+    <script>
+        let precio =450;
+        function total()
+        {
+        cantidad4*precio;
+        document.getElementById("precio").textContent =precio;
+        }
+    </script>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/bagute.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Negroni</h3>
+<p>Está hecho con Bitter Campari, Ginebra, hielo y una rodaja de naranja</p>
+<span>$450 MXN</span>
+<div class="contador5">
+    <button onclick="disminuir5()">−</button>
+    <span id="cantidad5">0</span>
+    <button onclick="incrementar5()">+</button>
+    </div>
+    <script>
+        let cantidad5 = 0;
+
+        function incrementar5() {
+            cantidad5++;
+            document.getElementById("cantidad5").textContent = cantidad5;
+        }
+
+        function disminuir5() {
+            if (cantidad5 > 0) {
+                cantidad5--;
+                document.getElementById("cantidad5").textContent = cantidad5;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+</div>
+    </section>
+    <section>
+        <div class="menu-items">
+
+    <div class="item">
+    <img src="imagen/daiquiri.jpg" width="150" height="120">
+    <h3>Daiquirí</h3>
+    <p>preparación típica es a base de ron blanco, hielo y zumo de limón</p>
+    <span>$150 MXN</span>
+
+    <div class="contador1">
+    <button onclick="disminuir1()">−</button>
+    <span id="cantidad1">0</span>
+    <button onclick="incrementar1()">+</button>
+    </div>
+    <script>
+        let cantidad1 = 0;
+
+        function incrementar1() {
+            cantidad1++;
+            document.getElementById("cantidad1").textContent = cantidad1;
+        }
+
+        function disminuir1() {
+            if (cantidad1 > 0) {
+                cantidad1--;
+                document.getElementById("cantidad1").textContent = cantidad1;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+
+<div class="item">
+<img src="imagen/margarita.jpg" width="150" height="120">
+<h3>Margarita</h3>
+<p> mezcla de limón, naranja, hielos y tequila</p>
+<span>$450 MXN</span>
+<div class="contador2">
+    <button onclick="disminuir2()">−</button>
+    <span id="cantidad2">0</span>
+    <button onclick="incrementar2()">+</button>
+    </div>
+    <script>
+        let cantidad2 = 0;
+
+        function incrementar2() {
+            cantidad2++;
+            document.getElementById("cantidad2").textContent = cantidad2;
+        }
+
+        function disminuir2() {
+            if (cantidad2 > 0) {
+                cantidad2--;
+                document.getElementById("cantidad2").textContent = cantidad2;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/curry.jpg" alt="curry indio" width="150" height="120">
+<h3>Martini</h3>
+<p> Compuesta de ginebra con vermú seco. 
+    lleva una aceituna o un twist de limón</p>
+<span>$450 MXN</span>
+<div class="contador3">
+    <button onclick="disminuir3()">−</button>
+    <span id="cantidad3">0</span>
+    <button onclick="incrementar3()">+</button>
+    </div>
+    <script>
+        let cantidad3 = 0;
+
+        function incrementar3() {
+            cantidad3++;
+            document.getElementById("cantidad3").textContent = cantidad3;
+        }
+
+        function disminuir3() {
+            if (cantidad3 > 0) {
+                cantidad3--;
+                document.getElementById("cantidad3").textContent = cantidad3;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+            
+
+<div class="item">
+    <img src="imagen/paella.jpg" alt="paella Española" width="150" height="120">
+<h3>Mojito</h3>
+<p>compuesto por ron, algunas cucharadas de azúcar,
+     limón, hierbabuena y en algunos casos agua mineralizada</p>
+<span>$450 MXN</span>
+<div class="contador4">
+    <button onclick="disminuir4()">−</button>
+    <span id="cantidad4">0</span>
+    <button onclick="incrementar4()">+</button>
+    </div>
+    <script>
+        let cantidad4 = 0;
+
+        function incrementar4() {
+            cantidad4++;
+            document.getElementById("cantidad4").textContent = cantidad4;
+        }
+
+        function disminuir4() {
+            if (cantidad4 > 0) {
+                cantidad4--;
+                document.getElementById("cantidad4").textContent = cantidad4;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+    <script>
+        let precio =450;
+        function total()
+        {
+        cantidad4*precio;
+        document.getElementById("precio").textContent =precio;
+        }
+    </script>
+</div>
+
+
+
+<div class="item">
+    <img src="imagen/bagute.jpg" alt="Pollo al horno con papas" width="150" height="120">
+<h3>Negroni</h3>
+<p>Está hecho con Bitter Campari, Ginebra, hielo y una rodaja de naranja</p>
+<span>$450 MXN</span>
+<div class="contador5">
+    <button onclick="disminuir5()">−</button>
+    <span id="cantidad5">0</span>
+    <button onclick="incrementar5()">+</button>
+    </div>
+    <script>
+        let cantidad5 = 0;
+
+        function incrementar5() {
+            cantidad5++;
+            document.getElementById("cantidad5").textContent = cantidad5;
+        }
+
+        function disminuir5() {
+            if (cantidad5 > 0) {
+                cantidad5--;
+                document.getElementById("cantidad5").textContent = cantidad5;
+            }
+        }
+    </script>
+    <br>
+    <button>ACEPTAR</button>
+</div>
+
+</div>
+    </section>
+    <footer>
+<h1>hello</h1>
+    </footer>
+
+</body>
+</html>

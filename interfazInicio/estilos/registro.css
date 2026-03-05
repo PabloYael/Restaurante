@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.formulario{
+    width: 400px;
+    background: #a06c3f;
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 4px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    box-shadow: 7px 18px 37px #834f23;
+}
+
+.formulario h4{
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.componentes{
+    width: 100%;
+    background: white;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    border: 1px solid #0b2839;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10px;
+}
+
+.formulario p{
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.formulario a{
+    color: #ffedba;
+    text-decoration: none;
+}
+.formulario a:hover{
+    color: grey;
+    text-decoration: underline;
+}
+
+.boton{
+    width: 50%;
+    background: #ffedba;
+    border: none;
+    padding: 12px;
+    color: black;
+    cursor: pointer;
+    margin: 16px 0;
+    font-size: 16px;
+    border-radius: 10px;
+}

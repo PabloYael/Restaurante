@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel Mesero</title>
+<link rel="icon" type="image/x-icon" href="../imagen/DG.jpeg">
+<link rel="stylesheet" href="mesero.css">
+
+</head>
+<body>
+
+<!-- MENÚ SUPERIOR -->
+<header class="topbar">
+    <h2><i class="fa-solid fa-user"></i>Delicias Gourmet</h2>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a>Nuevo Pedido</a>
+        <a>Pedidos Activos</a>
+        <a>Cerrar sesión</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- FORMULARIO DE PEDIDO -->
+     <center>
+    <section class="formulario">
+        <h2>Registrar Pedido</h2>
+
+        <form id="pedidoForm">
+            <div class="grupo">
+                <label>Mesa:</label>
+                <input type="number" id="mesa" required>
+            </div>
+
+            <div class="grupo">
+                <label>Platillo:</label>
+                <select id="platillo">
+                    <option>comida</option>
+                    <option>comida</option>
+                    <option>comida</option>
+                    <option>comida</option>
+                    <option>comida</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label>Cantidad:</label>
+                <input type="number" id="cantidad" min="1" value="1">
+            </div>
+
+            <button type="submit" class="btn">Enviar a Cocina</button>
+            <button type="submit" class="btn"><a href="pago.php">Pagar cuenta</a></button>
+        </form>
+    </section>
+
+   
+
+</div>
+<center>
+  <h1>Formulario de pedidos</h1>
+
+    <form action="validacion_menu.php" class="formulario"  method="post">
+        <!--Este es el nombre de Los Platillos junto con sus precios jejej -->
+        <h2>Platillos de la casa</h2>
+
+        <a href="orden.php">orden</a>
+        <div class="form-group">
+            <label class="platillo-nombre">Pollo al horno con papas</label>
+            <span class="platillo-costo">$850 MXN</span>
+            <input type="number" class="cantidad-input" name="pollo" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Filete Mignon</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="filete" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Curry Indio</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="curry" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Paella Española</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="paella" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Baguette Francés</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="baguette" placeholder="Cantidad" min="0" value="0">
+        </div>
+          <h2></h2>
+         <h2>Bebidas</h2>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Martini</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="martini" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Mojito</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="mojito" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Negroni</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="negroni" placeholder="Cantidad" min="0" value="0">
+        </div>
+  <!-- Bebidas energeticas -->
+       
+
+        <div class="form-group">
+            <label class="platillo-nombre">Daiquirí</label>
+            <span class="platillo-costo">$150 MXN</span>
+            <input type="number" class="cantidad-input" name="daiquiri" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <div class="form-group">
+            <label class="platillo-nombre">Margarita</label>
+            <span class="platillo-costo">$450 MXN</span>
+            <input type="number" class="cantidad-input" name="margarita" placeholder="Cantidad" min="0" value="0">
+        </div>
+
+        <!--Este es el boton de guardar-->
+        <div class="Boton-pedido">
+            <button>Guardar pedido</button>
+        </div>
+    </form></center>
+     <!-- PEDIDOS ENVIADOS -->
+    <section>
+        <h2>Pedidos Enviados</h2>
+        <div id="listaPedidos"></div>
+    </section>
+    </center>
+<script>
+const form = document.getElementById("pedidoForm");
+const lista = document.getElementById("listaPedidos");
+
+form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const mesa = document.getElementById("mesa").value;
+    const platillo = document.getElementById("platillo").value;
+    const cantidad = document.getElementById("cantidad").value;
+
+    const pedidoHTML = `
+        <div class="pedido">
+            <h3>Mesa ${mesa}</h3>
+            <p>${cantidad} ${platillo}</p>
+            <span class="estado enviado">Enviado a cocina</span>
+        </div>
+    `;
+
+    lista.innerHTML += pedidoHTML;
+
+    form.reset();
+});
+</script>
+
+</body>
+</html>

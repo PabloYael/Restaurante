@@ -1,0 +1,113 @@
+/* GENERAL */
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:#f4f6f9;
+}
+
+/* MENU SUPERIOR */
+.topbar{
+    background: black;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.topbar nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.topbar nav a:hover{
+    opacity:0.7;
+}
+
+/* CONTENEDOR */
+.container{
+    padding:40px;
+}
+
+/* FORMULARIO */
+.formulario{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:40px;
+    max-width:500px;
+}
+
+.grupo{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:500;
+}
+
+input, select{
+    width:100%;
+    padding:8px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+input:focus, select:focus{
+    outline:none;
+    border-color:#007bff;
+}
+
+/* BOTÓN */
+.btn{
+    background:#007bff;
+    color:white;
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0056b3;
+}
+
+/* PEDIDOS */
+.pedido{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.estado{
+    display:inline-block;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+    margin-top:10px;
+}
+
+.enviado{
+    background:#ffc107;
+    color:black;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .topbar{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .container{
+        padding:20px;
+    }
+}
